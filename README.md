@@ -19,11 +19,11 @@
 ## Recent Activity
 
 <!-- ACTIVITY:START -->
+- `2026-11-30` **govindtank.github.io** — feat(blog): publish 1 new post(s) - 2026-11-30
+- `2026-11-30` **govindtank.github.io** — feat(blog): upgrade MarkdownRenderer with interactive diffs, telemetry
+- `2026-11-30` **govindtank.is-a.dev** — feat: restore responsive mobile work carousel, add actual app screensh
+- `2026-11-30` **govindtank.is-a.dev** — fix: ensure 'Shipped. Scaled. Still running.' is fully visible and rep
 - `2026-11-26` **flutter_synced_lyrics** — feat: character & word flowing, Hindi song, TTML showcase, and decoupl
-- `2026-11-26` **flutter_synced_lyrics** — feat: initial release of flutter_synced_lyrics 1.0.0
-- `2026-11-24` **govindtank.github.io** — chore: merge origin/main automated blog updates and synchronize produc
-- `2026-11-24` **govindtank.github.io** — feat: modernize portfolio with 3D spatial executive identity, verified
-- `2026-11-24` **govindtank.github.io** — feat(blog): publish 1 new post(s) - 2026-11-24
 <!-- ACTIVITY:END -->
 
 *Last updated: 2026-08-07 19:04 UTC*
