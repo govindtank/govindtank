@@ -19,11 +19,11 @@
 ## Recent Activity
 
 <!-- ACTIVITY:START -->
-- `2027-01-01` **govindtank.github.io** — feat(blog): publish 1 new post(s) - 2027-01-01
-- `2026-12-31` **govindtank.github.io** — feat(blog): publish 1 new post(s) - 2026-12-31
-- `2026-12-30` **tinyasr_flutter** — Initial release: TinyASR Flutter package
-- `2026-12-30` **govindtank.github.io** — feat(blog): publish 1 new post(s) - 2026-12-30
-- `2026-12-29` **govindtank.github.io** — feat(blog): publish 1 new post(s) - 2026-12-29
+- `2027-01-01` **tinyasr_flutter** — Fix SVG infographic - padding, bounds, justification content
+- `2027-01-01` **flutter_whisper** — Fix SVG infographic - padding, bounds, justification content
+- `2027-01-01` **tinyasr_flutter** — Add architecture infographic SVG to README
+- `2027-01-01` **flutter_whisper** — Fix Dart formatting on whisper_engine.dart
+- `2027-01-01` **flutter_whisper** — Fix material_ui version constraint for SDK compatibility
 <!-- ACTIVITY:END -->
 
 *Last updated: 2026-08-07 19:04 UTC*
